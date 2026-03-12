@@ -1,0 +1,18 @@
+Total subjects: 17
+ID: 78782a1f-b085-45f7-b0a6-b6aedb228c38 | Code: LAW2344 | Name: Our constituition | isCombined: false | Group: null | Periods: 1 | Records: 0
+ID: dd8625c9-9b46-4967-849f-72692538f00f | Code: CSE0999 | Name: MOBILE APP DEV | isCombined: false | Group: null | Periods: 1 | Records: 0
+ID: 81287caa-d6ae-4232-9dae-475c035a9b4c | Code: CSE2274 | Name: COMPETITIVE PROGRAMMING | isCombined: false | Group: null | Periods: 2 | Records: 0
+ID: f144aa03-c453-4e28-9009-2206c9b929e4 | Code: CSE3427 | Name: JAVA FULL STACK  | isCombined: false | Group: null | Periods: 2 | Records: 0
+ID: 0dd7d118-bd7e-41f3-a762-cf8c254b7973 | Code: CIT2504 | Name: AI DEEP LEARNING | isCombined: false | Group: null | Periods: 2 | Records: 0
+ID: af33c71c-5776-4ec1-b903-c1eddf5148fe | Code: EEE1033 | Name: ELECTRIC VEHICLES | isCombined: false | Group: null | Periods: 3 | Records: 0
+ID: c7365a2d-68e4-41a5-b5d8-54ed74edb14b | Code: CIT2401 | Name: BLOCKCHAIN FOR IOT | isCombined: false | Group: null | Periods: 2 | Records: 0
+ID: e8851cd3-c010-4ad8-bf3e-34b4576f57fb | Code: CSE2504 | Name: AI DEEP LEARNING | isCombined: false | Group: null | Periods: 1 | Records: 0
+ID: a788efbd-44cc-4c17-9d88-f637bf4ccd7d | Code: CSE3426_P | Name: FRONTEND FULLSTACK LAB | isCombined: true | Group: FRONTEND FULLSTACK LAB | Periods: 1 | Records: 0
+ID: 08d68af9-2cbc-4ea2-87f0-927e34acac7b | Code: CSE3426 | Name: FRONTEND FULL STACK | isCombined: true | Group: CSE3226_P | Periods: 2 | Records: 0
+ID: 7382733e-89f2-44df-a4c1-3f5c56994bea | Code: CSE2285 | Name: CLOUD COMPUTING | isCombined: false | Group: null | Periods: 2 | Records: 0
+ID: 480e79a4-e702-41b2-9e9a-739298f63ffe | Code: CSE2506 | Name: MOBILE APP DEV LAB | isCombined: false | Group: null | Periods: 2 | Records: 0
+ID: bbf2d503-fd0d-4fbd-8203-b7415a2bf6ec | Code: CSE2505 | Name: MOBILE APP | isCombined: false | Group: null | Periods: 1 | Records: 0
+ID: 2129e8b8-d91d-43d5-9a5b-8ebb91d56ee8 | Code: CSE2401 | Name: BLOCKCHAIN FOR IOT | isCombined: false | Group: null | Periods: 1 | Records: 0
+ID: e02c9c93-8d1d-451f-ac9b-80f21b2ce89a | Code: CSE2286 | Name: CLOUD COMPUTING LAB | isCombined: false | Group: null | Periods: 1 | Records: 0
+ID: 899c62f5-a61d-42ab-95c1-b0fcc93cf889 | Code: CIT3427_P | Name: JAVA FULLSTACK LAB | isCombined: false | Group: null | Periods: 1 | Records: 0
+ID: aded94cf-53b7-4f14-8ad9-be284b9bb2cd | Code: APT4026 | Name: APTITUDE | isCombined: false | Group: null | Periods: 1 | Records: 0

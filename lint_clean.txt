@@ -1,0 +1,81 @@
+
+> new2appantigravity@0.1.0 lint
+> eslint
+
+
+C:\Users\supritsb\OneDrive\Desktop\new2appantigravity\src\app\dashboard\attendance\course-wise\page.tsx
+   7:34  warning  'markAttendance' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unused-vars
+  32:9   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\supritsb\OneDrive\Desktop\new2appantigravity\src\app\dashboard\attendance\course-wise\page.tsx:32:9
+  30 |
+  31 |     useEffect(() => {
+> 32 |         setIsMounted(true);
+     |         ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  33 |         const storedUser = localStorage.getItem("user");
+  34 |         if (storedUser) {
+  35 |             const u = JSON.parse(storedUser);  react-hooks/set-state-in-effect
+
+C:\Users\supritsb\OneDrive\Desktop\new2appantigravity\src\app\dashboard\attendance\daily\page.tsx
+  29:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\supritsb\OneDrive\Desktop\new2appantigravity\src\app\dashboard\attendance\daily\page.tsx:29:13
+  27 |         if (storedUser) {
+  28 |             const u = JSON.parse(storedUser);
+> 29 |             setUserId(u.id);
+     |             ^^^^^^^^^ Avoid calling setState() directly within an effect
+  30 |             loadRecords(u.id);
+  31 |         }
+  32 |     }, [loadRecords]);  react-hooks/set-state-in-effect
+
+C:\Users\supritsb\OneDrive\Desktop\new2appantigravity\src\app\dashboard\page.tsx
+  10:18  warning  'setData' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\supritsb\OneDrive\Desktop\new2appantigravity\src\app\dashboard\timetable\page.tsx
+   68:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\supritsb\OneDrive\Desktop\new2appantigravity\src\app\dashboard\timetable\page.tsx:68:13
+  66 |         if (storedUser) {
+  67 |             const u = JSON.parse(storedUser);
+> 68 |             setUserId(u.id);
+     |             ^^^^^^^^^ Avoid calling setState() directly within an effect
+  69 |             // loadTimetable is handled by the selectedDateStr effect below
+  70 |         }
+  71 |     }, []);  react-hooks/set-state-in-effect
+  105:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\supritsb\OneDrive\Desktop\new2appantigravity\src\app\dashboard\timetable\page.tsx:105:9
+  103 |             });
+  104 |         }
+> 105 |         setDates(generatedDates);
+      |         ^^^^^^^^ Avoid calling setState() directly within an effect
+  106 |
+  107 |         // Auto-scroll to center on the newly selected target date
+  108 |         setTimeout(() => {                                             react-hooks/set-state-in-effect
+
+??? 6 problems (4 errors, 2 warnings)
+

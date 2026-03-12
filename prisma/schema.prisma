@@ -1,0 +1,163 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+// User role definition (Student or Admin)
+// enum Role {
+//   STUDENT
+//   ADMIN
+// }
+
+model User {
+  id        String   @id @default(uuid())
+  role      String   @default("STUDENT")
+  
+  // Base fields
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  // Authentication (all unique fields required for Login/Signup)
+  email     String   @unique
+  password  String
+  
+  // Student-specific fields (Required for students per specs)
+  fullName     String?
+  rollNumber   String?   @unique
+  dateOfBirth  DateTime?
+  phoneNumber  String?   @unique
+  instituteName String?
+  branch       String?
+  class        String?
+  semester     String?
+  profilePicture String? // Base64 or URL
+  attendanceStartDate DateTime?
+  attendanceEndDate   DateTime?
+
+  // Overall attendance data (populated after actions)
+  overallPercentage Float @default(0.0)
+  totalHours        Int   @default(0)
+  attendedHours     Int   @default(0)
+  
+  // Settings
+  bunkPopupEnabled  Boolean @default(true)
+
+  // Relationships
+  subjects          Subject[]
+  timetable         TimetablePeriod[]
+  attendanceRecords AttendanceRecord[]
+  alerts            Alert[]
+  holidays          Holiday[]
+}
+
+model Subject {
+  id          String   @id @default(uuid())
+  courseCode  String
+  courseName  String
+  
+  isCombined     Boolean @default(false)
+  subjectGroupId String?
+  
+  // Attendance tracking per subject
+  totalHours    Int   @default(0)
+  attendedHours Int   @default(0)
+  percentage    Float @default(0.0)
+  riskStatus    String  @default("SAFE") // SAFE, WARNING, DANGER
+
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  timetablePeriods TimetablePeriod[]
+  attendanceRecords AttendanceRecord[]
+  
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  @@unique([userId, courseCode])
+}
+
+// Fixed Days: MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY
+model TimetablePeriod {
+  id          String   @id @default(uuid())
+  dayOfWeek   String   // MONDAY to SATURDAY
+  
+  // Stored as HH:MM format normally
+  startTime   String
+  endTime     String
+  room        String?
+  
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  subjectId   String
+  subject     Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  @@index([userId, dayOfWeek])
+}
+
+// enum AttendanceStatus {
+//   PRESENT
+//   ABSENT
+//   CANCELLED // Optional, for cancelled classes
+// }
+
+model AttendanceRecord {
+  id        String   @id @default(uuid())
+  date      DateTime // Real date of the class
+  
+  status    String
+  
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  subjectId String
+  subject   Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  @@unique([userId, subjectId, date])
+  @@index([userId, subjectId])
+  @@index([userId, date])
+}
+
+model Alert {
+  id          String   @id @default(uuid())
+  type        String   // e.g., "LOW_ATTENDANCE", "DANGER"
+  message     String
+  isRead      Boolean  @default(false)
+  
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  createdAt   DateTime @default(now())
+}
+
+model Holiday {
+  id      String   @id @default(uuid())
+  date    DateTime
+  reason  String?
+
+  userId  String
+  user    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+
+  @@unique([userId, date])
+}
+
+model SystemSettings {
+  id                    String   @id @default("default")
+  minimumAttendanceThreshold Float @default(75.0)
+  updatedAt             DateTime @updatedAt
+}

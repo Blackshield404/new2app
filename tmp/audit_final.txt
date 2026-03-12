@@ -1,0 +1,14 @@
+﻿--- User: SUPRIT SHIVKUMAR BIRADAR (a8d4dd4f-09a0-457b-a4da-82b02cb69700) ---
+Total Subjects: 5
+  [CS101] App Development (ID: bd7d809f-e1ad-4aa5-977c-99e9cce7acd0)
+  [CS105] CompTIA (ID: f8a3fe56-1e16-4e4e-bb37-bc5ac15078f8)
+  [CS104] Cybersecurity (ID: 308c7f73-2455-40cc-8159-13d954abc3f2)
+  [CS103] DSA (ID: 891512d9-2cf4-4ee7-8469-3014dd87d6f3)
+  [CS102] Web Development (ID: e409723a-fdd1-496b-a387-31062dc9e442)
+--- User: suprit (8cae5bda-3613-4be5-9dd2-3d22ad6fe76a) ---
+Total Subjects: 5
+  [CS101] App Development (ID: 06ecda50-0b40-4a7e-89fc-ce1eba97c37e)
+  [CS105] CompTIA (ID: 1217b25b-424e-4bc9-8609-579ab5aa4687)
+  [CS104] Cybersecurity (ID: fa99e422-c4fa-4e80-9fc4-006659dcf7b9)
+  [CS103] DSA (ID: a6218918-e81d-4009-a9a5-0c05f9479758)
+  [CS102] Web Development (ID: db0d6b95-ff5b-425a-9160-a22b9220d1e6)

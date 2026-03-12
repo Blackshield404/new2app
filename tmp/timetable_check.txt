@@ -1,0 +1,77 @@
+﻿User: SUPRIT SHIVKUMAR BIRADAR (a8d4dd4f-09a0-457b-a4da-82b02cb69700)
+Subjects available:
+[
+  {
+    "id": "99d8e3e4-6ac3-4b60-9f1e-b8509972e132",
+    "courseCode": "CSE301",
+    "courseName": "Web Development",
+    "totalHours": 0,
+    "attendedHours": 0,
+    "percentage": 0,
+    "riskStatus": "SAFE",
+    "userId": "a8d4dd4f-09a0-457b-a4da-82b02cb69700",
+    "createdAt": "2026-02-28T17:58:59.955Z",
+    "updatedAt": "2026-02-28T17:58:59.955Z"
+  },
+  {
+    "id": "894c460f-8106-4762-8e96-888d8c656c32",
+    "courseCode": "CSE302",
+    "courseName": "App Development",
+    "totalHours": 0,
+    "attendedHours": 0,
+    "percentage": 0,
+    "riskStatus": "SAFE",
+    "userId": "a8d4dd4f-09a0-457b-a4da-82b02cb69700",
+    "createdAt": "2026-02-28T17:58:59.973Z",
+    "updatedAt": "2026-02-28T17:58:59.973Z"
+  },
+  {
+    "id": "7c250c78-54a3-4885-adf9-53fbf6ae638d",
+    "courseCode": "CSE303",
+    "courseName": "Cyber Security",
+    "totalHours": 0,
+    "attendedHours": 0,
+    "percentage": 0,
+    "riskStatus": "SAFE",
+    "userId": "a8d4dd4f-09a0-457b-a4da-82b02cb69700",
+    "createdAt": "2026-02-28T17:58:59.982Z",
+    "updatedAt": "2026-02-28T17:58:59.982Z"
+  },
+  {
+    "id": "adb0b091-bab4-4206-b248-22aec77a3bc4",
+    "courseCode": "CSE304",
+    "courseName": "Database Systems",
+    "totalHours": 0,
+    "attendedHours": 0,
+    "percentage": 0,
+    "riskStatus": "SAFE",
+    "userId": "a8d4dd4f-09a0-457b-a4da-82b02cb69700",
+    "createdAt": "2026-02-28T17:58:59.986Z",
+    "updatedAt": "2026-02-28T17:58:59.986Z"
+  },
+  {
+    "id": "248f8722-df9c-4cb2-87d3-7c6605ec093b",
+    "courseCode": "CSE4678",
+    "courseName": "dsa",
+    "totalHours": 0,
+    "attendedHours": 0,
+    "percentage": 0,
+    "riskStatus": "WARNING",
+    "userId": "a8d4dd4f-09a0-457b-a4da-82b02cb69700",
+    "createdAt": "2026-02-24T02:29:47.262Z",
+    "updatedAt": "2026-02-28T17:34:52.404Z"
+  },
+  {
+    "id": "f6f673e4-a293-4711-ae4b-370fb5f3064a",
+    "courseCode": "MAT201",
+    "courseName": "Applied Mathematics",
+    "totalHours": 0,
+    "attendedHours": 0,
+    "percentage": 0,
+    "riskStatus": "SAFE",
+    "userId": "a8d4dd4f-09a0-457b-a4da-82b02cb69700",
+    "createdAt": "2026-02-28T17:58:59.992Z",
+    "updatedAt": "2026-02-28T17:58:59.992Z"
+  }
+]
+Existing Timetable Periods: 24

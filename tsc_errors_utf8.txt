@@ -1,0 +1,24 @@
+﻿next.config.ts(7,3): error TS2353: Object literal may only specify known properties, and 'eslint' does not exist in type 'NextConfig'.
+src/app/dashboard/attendance/course-wise/page.tsx(252,25): error TS2345: Argument of type '{ totalHours: number; attendedHours: number; percentage: number; riskStatus: string; attendanceRecords: { status: string; date: Date; }[]; courseName: string; courseCode: string; id: string; isCombined: boolean; subjectGroupId: string | null; }[]' is not assignable to parameter of type 'SetStateAction<SubjectData[]>'.
+  Type '{ totalHours: number; attendedHours: number; percentage: number; riskStatus: string; attendanceRecords: { status: string; date: Date; }[]; courseName: string; courseCode: string; id: string; isCombined: boolean; subjectGroupId: string | null; }[]' is not assignable to type 'SubjectData[]'.
+    Type '{ totalHours: number; attendedHours: number; percentage: number; riskStatus: string; attendanceRecords: { status: string; date: Date; }[]; courseName: string; courseCode: string; id: string; isCombined: boolean; subjectGroupId: string | null; }' is not assignable to type 'SubjectData'.
+      Types of property 'subjectGroupId' are incompatible.
+        Type 'string | null' is not assignable to type 'string | undefined'.
+          Type 'null' is not assignable to type 'string | undefined'.
+src/app/dashboard/attendance/course-wise/page.tsx(485,63): error TS2304: Cannot find name 'TrendingUp'.
+src/app/dashboard/attendance/daily/page.tsx(186,67): error TS2551: Property 'subject' does not exist on type '{ status: string; subjectId: string; }'. Did you mean 'subjectId'?
+src/app/dashboard/attendance/daily/page.tsx(189,100): error TS2551: Property 'subject' does not exist on type '{ status: string; subjectId: string; }'. Did you mean 'subjectId'?
+src/app/dashboard/attendance/daily/page.tsx(189,118): error TS18047: 'p' is possibly 'null'.
+src/app/dashboard/attendance/daily/page.tsx(189,120): error TS2551: Property 'subject' does not exist on type '{ status: string; subjectId: string; }'. Did you mean 'subjectId'?
+src/app/dashboard/layout.tsx(93,29): error TS2345: Argument of type '{ id: string; totalHours: number; attendedHours: number; createdAt: Date; updatedAt: Date; role: string; email: string; password: string; fullName: string | null; rollNumber: string | null; ... 10 more ...; bunkPopupEnabled: boolean; }' is not assignable to parameter of type 'SetStateAction<{ id?: string | undefined; role?: string | undefined; fullName?: string | undefined; semester?: string | undefined; profilePicture?: string | null | undefined; } | null>'.
+  Type '{ id: string; totalHours: number; attendedHours: number; createdAt: Date; updatedAt: Date; role: string; email: string; password: string; fullName: string | null; rollNumber: string | null; ... 10 more ...; bunkPopupEnabled: boolean; }' is not assignable to type '{ id?: string | undefined; role?: string | undefined; fullName?: string | undefined; semester?: string | undefined; profilePicture?: string | null | undefined; }'.
+    Types of property 'fullName' are incompatible.
+      Type 'string | null' is not assignable to type 'string | undefined'.
+        Type 'null' is not assignable to type 'string | undefined'.
+src/app/dashboard/layout.tsx(297,26): error TS2304: Cannot find name 'BarChart3'.
+src/app/dashboard/page.tsx(612,73): error TS2304: Cannot find name 'cn'.
+src/app/dashboard/page.tsx(617,74): error TS2304: Cannot find name 'cn'.
+src/app/dashboard/timetable/page.tsx(515,68): error TS2339: Property 'isCombined' does not exist on type '{ courseCode: string; courseName: string; id: string; }'.
+src/components/notifications/NotificationProvider.tsx(57,17): error TS2353: Object literal may only specify known properties, and 'actions' does not exist in type 'NotificationOptions'.
+src/lib/actions/profile.ts(115,32): error TS18047: 'user.phoneNumber' is possibly 'null'.
+tmp/test_toggle.ts(1,31): error TS2307: Cannot find module './src/lib/actions/holiday' or its corresponding type declarations.
